@@ -24,9 +24,9 @@
         <span>Multiio</span>
     </div>
     <nav class="nav-options">
-        <div class="options" onclick="home()"><i class="fa-solid fa-house" style="color: #bd2626;"></i> Home</div>
-        <div class="options" onclick="food()"><i class="fa-solid fa-bowl-food" style="color: #bd2626;"></i> Food</div>
-        <div class="options" onclick="fashion()"><i class="fa-solid fa-shirt" style="color: #bd2626;"></i> Fashion</div>
+        <div class="options"><i class="fa-solid fa-house" style="color: #bd2626;"></i> Home</div>
+        <div class="options"><i class="fa-solid fa-bowl-food" style="color: #bd2626;"></i> Food</div>
+        <div class="options"><i class="fa-solid fa-shirt" style="color: #bd2626;"></i> Fashion</div>
         <div class="options"><i class="fa-solid fa-clapperboard" style="color: #bd2626;"></i> Movies</div>
     </nav>
     <div class="auth-buttons">
@@ -230,19 +230,19 @@
       <img src="images/The-UP-Files.jpeg">
       <b>The Up Files(2024)</b>
       <hr>
-      <p class="p">Get Notify <i class="fa-regular fa-bell" onclick="fun1()"></i></p>
+      <p class="p">Get Notify <i class="fa-regular fa-bell" onclick="fun()"></i></p>
     </div>
     <div class="movie">
       <img src="images/Gharat_Ganpati.jpg">
       <b>Gharat Ganpati(2024)</b>
       <hr>
-      <p class="p">Get Notify <i class="fa-regular fa-bell" onclick="fun1()"></i></p>
+      <p class="p">Get Notify <i class="fa-regular fa-bell" onclick="fun()"></i></p>
     </div>
     <div class="movie">
       <img src="images/kill.jpg">
       <b>Kill(2024)</b>
       <hr>
-      <p class="p">Get Notify <i class="fa-regular fa-bell" onclick="fun1()"></i></p>
+      <p class="p">Get Notify <i class="fa-regular fa-bell" onclick="fun()"></i></p>
     </div>
 </div>
   <div class="English2">
@@ -269,7 +269,7 @@
     </div>
 </div>
 <script>
-  function fun1(){
+  function fun(){
     var x = document.getElementsByName("i")[0];
     alert("you Get notification on movie release!...");
     console.log(x);
@@ -287,15 +287,6 @@ function fun2(data){
   z.style.width="0px";
   z.style.color="red";
    console.log(z);
-}
-function home(){
-  window.location.href = "./index.html"
-}
-function food(){
-  window.location.href = "./Multio_food.html"
-}
-function fashion(){
-    window.location.href="./multiplex.html"
 }
 </script>
 </body>
